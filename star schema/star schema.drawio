@@ -1,0 +1,148 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36" version="29.2.7">
+  <diagram id="C5RBs43oDa-KdzZeNtuy" name="Page-1">
+    <mxGraphModel dx="1243" dy="891" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        
+        <!-- CustomerDim -->
+        <mxCell id="CustomerDim" style="swimlane;verticalAlign=top;rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry width="160" height="180" x="100" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="CustomerDim_Label" value="CustomerDim" style="text;align=center;verticalAlign=top;" vertex="1" parent="CustomerDim">
+          <mxGeometry width="160" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="CustomerKey" value="PK. CustomerKey" style="text;align=center;verticalAlign=top;" vertex="1" parent="CustomerDim">
+          <mxGeometry width="160" height="30" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="CustomerID" value="CustomerID" style="text;align=center;verticalAlign=top;" vertex="1" parent="CustomerDim">
+          <mxGeometry width="160" height="30" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="CustomerCountry" value="Country" style="text;align=center;verticalAlign=top;" vertex="1" parent="CustomerDim">
+          <mxGeometry width="160" height="30" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="FirstPurchaseDate" value="FirstPurchaseDate" style="text;align=center;verticalAlign=top;" vertex="1" parent="CustomerDim">
+          <mxGeometry width="160" height="30" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="TotalTransactions" value="TotalTransactions" style="text;align=center;verticalAlign=top;" vertex="1" parent="CustomerDim">
+          <mxGeometry width="160" height="30" y="150" as="geometry" />
+        </mxCell>
+        
+        <!-- ProductDim -->
+        <mxCell id="ProductDim" style="swimlane;verticalAlign=top;rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry width="160" height="180" x="100" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="ProductDim_Label" value="ProductDim" style="text;align=center;verticalAlign=top;" vertex="1" parent="ProductDim">
+          <mxGeometry width="160" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ProductDim_ProductKey" value="PK. ProductKey" style="text;align=center;verticalAlign=top;" vertex="1" parent="ProductDim">
+          <mxGeometry width="160" height="30" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="StockCode" value="StockCode" style="text;align=center;verticalAlign=top;" vertex="1" parent="ProductDim">
+          <mxGeometry width="160" height="30" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Description" value="Description" style="text;align=center;verticalAlign=top;" vertex="1" parent="ProductDim">
+          <mxGeometry width="160" height="30" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="Category" value="Category" style="text;align=center;verticalAlign=top;" vertex="1" parent="ProductDim">
+          <mxGeometry width="160" height="30" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="Price" value="Price" style="text;align=center;verticalAlign=top;" vertex="1" parent="ProductDim">
+          <mxGeometry width="160" height="30" y="150" as="geometry" />
+        </mxCell>
+        
+        <!-- TimeDim -->
+        <mxCell id="TimeDim" style="swimlane;verticalAlign=top;rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry width="160" height="210" x="100" y="550" as="geometry" />
+        </mxCell>
+        <mxCell id="TimeDim_Label" value="TimeDim" style="text;align=center;verticalAlign=top;" vertex="1" parent="TimeDim">
+          <mxGeometry width="160" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="TimeDim_TimeKey" value="PK. TimeKey" style="text;align=center;verticalAlign=top;" vertex="1" parent="TimeDim">
+          <mxGeometry width="160" height="30" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Date" value="Date" style="text;align=center;verticalAlign=top;" vertex="1" parent="TimeDim">
+          <mxGeometry width="160" height="30" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Day" value="Day" style="text;align=center;verticalAlign=top;" vertex="1" parent="TimeDim">
+          <mxGeometry width="160" height="30" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="Month" value="Month" style="text;align=center;verticalAlign=top;" vertex="1" parent="TimeDim">
+          <mxGeometry width="160" height="30" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="Quarter" value="Quarter" style="text;align=center;verticalAlign=top;" vertex="1" parent="TimeDim">
+          <mxGeometry width="160" height="30" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="Year" value="Year" style="text;align=center;verticalAlign=top;" vertex="1" parent="TimeDim">
+          <mxGeometry width="160" height="30" y="180" as="geometry" />
+        </mxCell>
+        
+        <!-- LocationDim -->
+        <mxCell id="LocationDim" style="swimlane;verticalAlign=top;rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry width="160" height="150" x="900" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="LocationDim_Label" value="LocationDim" style="text;align=center;verticalAlign=top;" vertex="1" parent="LocationDim">
+          <mxGeometry width="160" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="LocationKey" value="PK. LocationKey" style="text;align=center;verticalAlign=top;" vertex="1" parent="LocationDim">
+          <mxGeometry width="160" height="30" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="LocationCountry" value="Country" style="text;align=center;verticalAlign=top;" vertex="1" parent="LocationDim">
+          <mxGeometry width="160" height="30" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Region" value="Region" style="text;align=center;verticalAlign=top;" vertex="1" parent="LocationDim">
+          <mxGeometry width="160" height="30" y="90" as="geometry" />
+        </mxCell>
+        
+        <!-- SalesFact (Center) -->
+        <mxCell id="SalesFact" style="swimlane;verticalAlign=top;rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry width="160" height="300" x="500" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="SalesFact_Label" value="SalesFact" style="text;align=center;verticalAlign=top;" vertex="1" parent="SalesFact">
+          <mxGeometry width="160" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="SalesID" value="PK. SalesID" style="text;align=center;verticalAlign=top;" vertex="1" parent="SalesFact">
+          <mxGeometry width="160" height="30" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="FK_CustomerKey" value="FK. CustomerKey" style="text;align=center;verticalAlign=top;" vertex="1" parent="SalesFact">
+          <mxGeometry width="160" height="30" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="FK_ProductKey" value="FK. ProductKey" style="text;align=center;verticalAlign=top;" vertex="1" parent="SalesFact">
+          <mxGeometry width="160" height="30" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="FK_TimeKey" value="FK. TimeKey" style="text;align=center;verticalAlign=top;" vertex="1" parent="SalesFact">
+          <mxGeometry width="160" height="30" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="FK_LocationKey" value="FK. LocationKey" style="text;align=center;verticalAlign=top;" vertex="1" parent="SalesFact">
+          <mxGeometry width="160" height="30" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="Quantity" value="Quantity" style="text;align=center;verticalAlign=top;" vertex="1" parent="SalesFact">
+          <mxGeometry width="160" height="30" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="UnitPrice" value="UnitPrice" style="text;align=center;verticalAlign=top;" vertex="1" parent="SalesFact">
+          <mxGeometry width="160" height="30" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="TotalSales" value="TotalSales" style="text;align=center;verticalAlign=top;" vertex="1" parent="SalesFact">
+          <mxGeometry width="160" height="30" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="InvoiceID" value="InvoiceID" style="text;align=center;verticalAlign=top;" vertex="1" parent="SalesFact">
+          <mxGeometry width="160" height="30" y="270" as="geometry" />
+        </mxCell>
+        
+        <!-- Relationships -->
+        <mxCell id="edge1" edge="1" parent="1" source="CustomerDim" target="SalesFact" style="endArrow=blockThin;html=1;rounded=0;exitX=0.5;exitY=1;entryX=0.25;entryY=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge2" edge="1" parent="1" source="ProductDim" target="SalesFact" style="endArrow=blockThin;html=1;rounded=0;exitX=0.5;exitY=1;entryX=0.5;entryY=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge3" edge="1" parent="1" source="TimeDim" target="SalesFact" style="endArrow=blockThin;html=1;rounded=0;exitX=0.5;exitY=1;entryX=0.75;entryY=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge4" edge="1" parent="1" source="LocationDim" target="SalesFact" style="endArrow=blockThin;html=1;rounded=0;exitX=0.5;exitY=1;entryX=1;entryY=0.5;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
